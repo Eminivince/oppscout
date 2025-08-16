@@ -1,0 +1,30 @@
+
+sites:
+  # ---- JobStash (Web3) ----
+  - name: "JobStash – Engineering"
+    url: "https://jobstash.xyz/jobs?classifications=engineering"
+    list_selector: "a[href*='/jobs/'][href$='/details']"
+    title_selector: ":self"
+    link_selector: ":self"
+    date_selector: null
+    keywords: ["solidity","rust","infra","protocol","security"]
+    interval_minutes: 30
+
+  - name: "JobStash – Community/BD"
+    url: "https://jobstash.xyz/jobs?classifications=community"
+    list_selector: "a[href*='/jobs/'][href$='/details']"
+    title_selector: ":self"
+    link_selector: ":self"
+    date_selector: null
+    keywords: ["community","growth","bd","ecosystem","advocate"]
+    interval_minutes: 30
+
+  # ---- Careers24 (South Africa) ----
+  - name: "Careers24 – All SA"
+    url: "https://www.careers24.com/jobs/"
+    list_selector: "a[href*='/jobs/adverts/']"
+    title_selector: ":self"
+    link_selector: ":self"
+    date_selector: null
+    keywords: []
+    interval_minutes: 60

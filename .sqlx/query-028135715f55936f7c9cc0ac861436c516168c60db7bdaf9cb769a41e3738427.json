@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "\n            UPDATE items\n               SET title = ?1,\n                   last_seen_at = datetime('now')\n             WHERE url = ?2\n            ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 2
+    },
+    "nullable": []
+  },
+  "hash": "028135715f55936f7c9cc0ac861436c516168c60db7bdaf9cb769a41e3738427"
+}
